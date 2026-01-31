@@ -1,0 +1,7 @@
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\obj\Debug\Tree.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\obj\Debug\Tree.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\bin\Debug\Tree.exe.config
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\bin\Debug\Tree.exe
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\bin\Debug\Tree.pdb
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\obj\Debug\Tree.exe
+C:\Users\ASUS\Desktop\New folder\Trees\Tree\Tree\obj\Debug\Tree.pdb
